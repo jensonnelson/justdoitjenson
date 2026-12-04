@@ -5,7 +5,7 @@
 :root {
   --black: #0a0a0a;
   --white: #f5f4f0;
-  --orange: #FF4713;
+  --orange: #E05A5F;
   --mid: #131313;
   --rule: rgba(255,255,255,0.07);
   --serif: 'Bebas Neue', sans-serif;
@@ -68,7 +68,7 @@ nav {
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
-.nav-cta:hover { background: #e03e10 !important; opacity: 1 !important; }
+.nav-cta:hover { background: #C94B50 !important; opacity: 1 !important; }
 
 /* === SHARED SECTION === */
 section { padding: 84px 48px; border-top: 1px solid var(--rule); }
@@ -115,7 +115,7 @@ strong { color: var(--white); font-weight: 500; }
   text-decoration: none;
   transition: background 0.2s;
 }
-.btn-primary:hover { background: #e03e10; opacity: 1; }
+.btn-primary:hover { background: #C94B50; opacity: 1; }
 .btn-secondary {
   display: inline-block;
   border: 1px solid rgba(245,244,240,0.15);
